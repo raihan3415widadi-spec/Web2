@@ -1,0 +1,41 @@
+{
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "game_version": "1.2.72.283.1",
+    "game_force_version": "1.2.72.283.1",
+    "game_apk_address": "https://magicchessgogo.com/download/",
+    "game_patch_cdn": [
+      "http://akmcdn.mc.moontontech.com/res_version"
+    ],
+    "game_version_cdn": [
+      "http://akmcdn.mc.moontontech.com/win_res_version5_mc2"
+    ],
+    "launcher_version": "1.2.06",
+    "launcher_force_version": "0.0.1",
+    "launcher_apk_address": "https://magicchessgogo.com/download/",
+    "launcher_patch_cdn": [
+      "http://akmcdn.mc.moontontech.com/McggLauncher/launcher_patch/out"
+    ],
+    "launcher_version_cdn": [
+      "http://akmcdn.mc.moontontech.com/McggLauncher/launcher_patch/out"
+    ],
+    "social": {},
+    "main_background_url": "https://akmstatic.ml.youngjoygame.com/mlbbpromo/128mc/S5-PCloading.jpg",
+    "main_background_md5": "1",
+    "top_slide_items": [
+      {
+        "image_url": "https://akmstatic.ml.youngjoygame.com/mlbbpromo/128mc/S5-windows1.jpg",
+        "link_url": "https://www.youtube.com/watch?v=7ivgfzb_Dr4&t=19s",
+        "start_time": "2025-05-07T08:00:00Z",
+        "end_time": "2027-05-31T08:00:00Z",
+        "show_order": "1",
+        "country": ""
+      }
+    ],
+    "locals": [],
+    "time": 1776403666,
+    "signature": "",
+    "signature_string_test": ""
+  }
+}
